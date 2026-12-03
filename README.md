@@ -30,6 +30,8 @@
 
 ## 5.- Estresando al servidor
 
+📄 [Ver documentación y pruebas de estrés (5.md)](5.md)
+
 ## 6.- Creación de consultas personalizadas y diseño de nuevos paneles
 
 📄 [Ver documentación y práctica 6 (6.md)](6.md)
