@@ -20,13 +20,23 @@
 
 ## 0.- Introducción a Prometheus y Grafana
 
+📄 [Ver introducción (0.md)](0.md)
+
 ## 1.- Instalación de Prometheus
+
+📄 [Ver instalación de Prometheus y Node Exporter (1.md)](1.md)
 
 ## 2.- Instalación de Grafana
 
+📄 [Ver instalación de Grafana (2.md)](2.md)
+
 ## 3.- Añadir Prometheus como Data Source
 
+📄 [Ver configuración de Data Source y Dashboard (3.md)](3.md)
+
 ## 4.- Monitorización de varios servidores
+
+📄 [Ver monitorización de varios servidores (4.md)](4.md)
 
 ## 5.- Estresando al servidor
 
