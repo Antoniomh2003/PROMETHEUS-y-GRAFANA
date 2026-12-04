@@ -48,4 +48,6 @@
 
 ## 7.- Alertas con gmail
 
+📄 [Ver configuración de alertas con Gmail (7.md)](7.md)
+
 ## 8.- Tarea: Monitorización de bases de datos mariadb
