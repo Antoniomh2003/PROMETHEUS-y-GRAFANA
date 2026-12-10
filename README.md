@@ -17,6 +17,7 @@
 | **6** | 🔍 **Consultas personalizadas y paneles** | PromQL avanzado y resolución de la Práctica 06 | [📄 6.md](6.md) |
 | **7** | 📧 **Alertas con Gmail** | Configuración SMTP, *Contact Point*, regla de RAM y plantilla dinámica | [📄 7.md](7.md) |
 | **8** | 🗄️ **Monitorización de MariaDB** | `mariadb-server`, `prometheus-mysqld-exporter`, estrés con `mysqlslap` y *MySQL Overview* | [📄 8.md](8.md) |
+| **9** | 🌐 **Monitorización de un servidor Web** | Página web en Apache2, `mod_status`, `prometheus-apache-exporter` y estrés con `ab` | [📄 9.md](9.md) |
 
 ---
 
@@ -31,6 +32,8 @@
 | 🖥️ **Node Exporter (`roma`)** | `172.26.2.207` (Proxmox) | `9100` | Métricas del nodo remoto `roma` |
 | 🗄️ **MariaDB** | `172.26.2.57` (`debian13`) | `3306` | Servidor de bases de datos relacional |
 | 📡 **MySQLd Exporter** | `172.26.2.57` (`debian13`) | `9104` | Exportación de métricas de MariaDB hacia Prometheus |
+| 🌐 **Apache2** | `172.26.2.57` (`debian13`) | `80` | Servidor web HTTP (`/var/www/html` y `/server-status`) |
+| 📡 **Apache Exporter** | `172.26.2.57` (`debian13`) | `9117` | Exportación de métricas de Apache2 hacia Prometheus |
 
 ---
 
